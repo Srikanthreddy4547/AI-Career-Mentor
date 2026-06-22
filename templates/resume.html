@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Builder</title>
+
+    <style>
+
+        body{
+            background:#0f172a;
+            color:white;
+            font-family:Arial;
+            padding:30px;
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:12px;
+            margin-top:10px;
+            margin-bottom:15px;
+            border:none;
+            border-radius:8px;
+        }
+
+        button{
+            padding:12px 20px;
+            background:#2563eb;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        .resume{
+            background:#1e293b;
+            padding:20px;
+            margin-top:30px;
+            border-radius:10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>📄 Resume Builder</h1>
+
+<input type="text" id="name" placeholder="Full Name">
+
+<input type="text" id="email" placeholder="Email">
+
+<input type="text" id="phone" placeholder="Phone">
+
+<input type="text" id="location" placeholder="Location">
+
+<input type="text" id="linkedin" placeholder="LinkedIn">
+
+<textarea id="summary"
+placeholder="Professional Summary"></textarea>
+
+<textarea id="languages"
+placeholder="Languages (Python, SQL...)"></textarea>
+
+<textarea id="libraries"
+placeholder="Libraries (Pandas, NumPy...)"></textarea>
+
+<textarea id="concepts"
+placeholder="Core Concepts"></textarea>
+
+<textarea id="tools"
+placeholder="Tools & Platforms"></textarea>
+
+<textarea id="internship"
+placeholder="Internship Experience"></textarea>
+<textarea id="certifications"
+placeholder="Certifications"></textarea>
+
+<textarea id="achievements"
+placeholder="Achievements"></textarea>
+<input type="text" id="degree" placeholder="Degree">
+
+<input type="text" id="cgpa" placeholder="CGPA">
+
+<input type="text" id="internship_company"
+placeholder="Internship Company">
+
+<input type="text" id="internship_duration"
+placeholder="Internship Duration">
+
+<textarea id="education"
+placeholder="Education"></textarea>
+
+<textarea id="skills"
+placeholder="Skills"></textarea>
+
+<textarea id="projects"
+placeholder="Projects"></textarea>
+
+<button onclick="generateResume()">
+Generate Resume
+</button>
+
+<button onclick="downloadPDF()">
+📄 Download PDF
+</button>
+
+<div id="resumeOutput"></div>
+
+<script>
+
+function generateResume(){
+
+    let name =
+    document.getElementById("name").value;
+
+    let email =
+    document.getElementById("email").value;
+
+   let phone =
+document.getElementById("phone").value;
+
+let location =
+document.getElementById("location").value;
+
+let linkedin =
+document.getElementById("linkedin").value;
+
+let summary =
+document.getElementById("summary").value;
+
+let languages =
+document.getElementById("languages").value;
+
+let libraries =
+document.getElementById("libraries").value;
+
+let concepts =
+document.getElementById("concepts").value;
+
+let tools =
+document.getElementById("tools").value;
+
+let internship =
+document.getElementById("internship").value;
+let certifications =
+document.getElementById("certifications").value;
+
+let achievements =
+document.getElementById("achievements").value;
+let degree =
+document.getElementById("degree").value;
+
+let cgpa =
+document.getElementById("cgpa").value;
+
+let internship_company =
+document.getElementById("internship_company").value;
+
+let internship_duration =
+document.getElementById("internship_duration").value;
+
+    let education =
+    document.getElementById("education").value;
+
+    let skills =
+    document.getElementById("skills").value;
+
+    let projects =
+    document.getElementById("projects").value;
+
+   document.getElementById("resumeOutput").innerHTML = `
+
+<div class="resume">
+
+<h2>${name}</h2>
+
+<p>
+${phone} | ${email}
+</p>
+
+<p>
+${location} | ${linkedin}
+</p>
+
+<hr>
+
+<h3>SUMMARY</h3>
+<p>${summary}</p>
+
+<hr>
+
+<h3>SKILLS</h3>
+
+<p><b>Languages:</b> ${languages}</p>
+
+<p><b>Libraries:</b> ${libraries}</p>
+
+<p><b>Core Concepts:</b> ${concepts}</p>
+
+<p><b>Tools & Platforms:</b> ${tools}</p>
+
+<hr>
+
+<h3>INTERNSHIP</h3>
+
+<p><b>${internship_company}</b></p>
+
+<p>${internship_duration}</p>
+
+<p>${internship}</p>
+
+<hr>
+
+<h3>CERTIFICATIONS</h3>
+<p>${certifications}</p>
+
+<hr>
+
+<h3>ACHIEVEMENTS</h3>
+<p>${achievements}</p>
+
+<hr>
+
+<h3>PROJECTS</h3>
+<p>${projects}</p>
+
+<hr>
+
+<h3>EDUCATION</h3>
+
+<p><b>${degree}</b></p>
+
+<p>CGPA: ${cgpa}</p>
+
+<p>${education}</p>
+</div>
+`;
+}
+function downloadPDF(){
+
+    let name =
+    document.getElementById("name").value;
+
+    let email =
+    document.getElementById("email").value;
+
+    let phone =
+    document.getElementById("phone").value;
+
+    let location =
+    document.getElementById("location").value;
+
+    let linkedin =
+    document.getElementById("linkedin").value;
+
+    let summary =
+    document.getElementById("summary").value;
+
+    let languages =
+    document.getElementById("languages").value;
+
+    let libraries =
+    document.getElementById("libraries").value;
+
+    let concepts =
+    document.getElementById("concepts").value;
+
+    let tools =
+    document.getElementById("tools").value;
+
+    let internship =
+    document.getElementById("internship").value;
+    let degree =
+document.getElementById("degree").value;
+
+let cgpa =
+document.getElementById("cgpa").value;
+
+let internship_company =
+document.getElementById("internship_company").value;
+
+let internship_duration =
+document.getElementById("internship_duration").value;
+    let certifications =
+document.getElementById("certifications").value;
+
+let achievements =
+document.getElementById("achievements").value;
+
+    let education =
+    document.getElementById("education").value;
+
+    let skills =
+    document.getElementById("skills").value;
+
+    let projects =
+    document.getElementById("projects").value;
+
+    let url =
+    `/download_resume?name=${encodeURIComponent(name)}
+    &email=${encodeURIComponent(email)}
+    &phone=${encodeURIComponent(phone)}
+    &location=${encodeURIComponent(location)}
+    &linkedin=${encodeURIComponent(linkedin)}
+    &summary=${encodeURIComponent(summary)}
+    &languages=${encodeURIComponent(languages)}
+    &libraries=${encodeURIComponent(libraries)}
+    &concepts=${encodeURIComponent(concepts)}
+    &tools=${encodeURIComponent(tools)}
+    &internship=${encodeURIComponent(internship)}
+&degree=${encodeURIComponent(degree)}
+&cgpa=${encodeURIComponent(cgpa)}
+&internship_company=${encodeURIComponent(internship_company)}
+&internship_duration=${encodeURIComponent(internship_duration)}
+    &certifications=${encodeURIComponent(certifications)}
+    &achievements=${encodeURIComponent(achievements)}
+    &education=${encodeURIComponent(education)}
+    &skills=${encodeURIComponent(skills)}
+    &projects=${encodeURIComponent(projects)}`;
+
+    window.location.href = url;
+}
+</script>
+
+</body>
+</html>

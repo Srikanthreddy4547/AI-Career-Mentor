@@ -1,0 +1,196 @@
+[
+  {
+    "career": "Data Analyst",
+    "skills": ["SQL", "Excel", "Power BI", "Python"],
+    "salary": "3-8 LPA",
+    "roadmap": "SQL -> Excel -> Power BI -> Python -> Projects",
+    "future_scope": "Very High Demand",
+    "projects": [
+      "Sales Analytics Dashboard",
+      "Customer Churn Prediction",
+      "HR Analytics Dashboard",
+      "Supply Chain Analytics",
+      "Financial Performance Dashboard"
+    ]
+  },
+
+  {
+    "career": "AI Engineer",
+    "skills": ["Python", "Machine Learning", "Deep Learning", "Generative AI"],
+    "salary": "6-15 LPA",
+    "roadmap": "Python -> ML -> DL -> GenAI -> Projects",
+    "future_scope": "Explosive Growth",
+    "projects": [
+      "AI Career Mentor",
+      "Resume Analyzer",
+      "AI Interview Assistant",
+      "Medical Diagnosis System",
+      "Multilingual AI Chatbot"
+    ]
+  },
+
+  {
+    "career": "Data Engineer",
+    "skills": ["SQL", "Python", "ETL", "Cloud", "Data Warehousing"],
+    "salary": "5-12 LPA",
+    "roadmap": "SQL -> Python -> ETL -> Cloud -> Projects",
+    "future_scope": "High Demand",
+    "projects": [
+      "ETL Pipeline System",
+      "Real-Time Data Pipeline",
+      "Cloud Data Warehouse",
+      "Big Data Analytics Platform",
+      "Data Lake Architecture"
+    ]
+  },
+
+  {
+    "career": "Software Developer",
+    "skills": ["Java", "Python", "DSA", "Web Development"],
+    "salary": "4-12 LPA",
+    "roadmap": "Programming -> DSA -> Projects -> Interviews",
+    "future_scope": "High Demand",
+    "projects": [
+      "Food Delivery Application",
+      "E-Commerce Platform",
+      "Job Portal System",
+      "Student Management System",
+      "Expense Tracker Application"
+    ]
+  },
+
+  {
+    "career": "Cybersecurity Analyst",
+    "skills": ["Networking", "Linux", "Security Tools", "Ethical Hacking"],
+    "salary": "5-10 LPA",
+    "roadmap": "Networking -> Linux -> Security -> Certifications",
+    "future_scope": "Rapid Growth",
+    "projects": [
+      "Phishing Detection System",
+      "Network Vulnerability Scanner",
+      "Security Monitoring Dashboard",
+      "Password Strength Analyzer",
+      "Intrusion Detection System"
+    ]
+  },
+
+  {
+    "career": "Embedded Systems Engineer",
+    "skills": ["C", "C++", "Microcontrollers", "Arduino", "IoT"],
+    "salary": "4-10 LPA",
+    "roadmap": "C Programming -> Embedded Projects -> IoT",
+    "future_scope": "Growing Demand",
+    "projects": [
+      "Smart Home Automation",
+      "Smart Irrigation System",
+      "IoT Weather Monitoring",
+      "Smart Parking System",
+      "Home Security System"
+    ]
+  },
+
+  {
+    "career": "VLSI Engineer",
+    "skills": ["Verilog", "VHDL", "Digital Electronics", "ASIC Design"],
+    "salary": "5-12 LPA",
+    "roadmap": "Digital Electronics -> Verilog -> VLSI Design",
+    "future_scope": "Strong Demand",
+    "projects": [
+      "ALU Design Using Verilog",
+      "RISC Processor Design",
+      "Traffic Light Controller",
+      "UART Communication Module",
+      "Digital Clock Design"
+    ]
+  },
+
+  {
+    "career": "IoT Engineer",
+    "skills": ["Sensors", "Arduino", "Raspberry Pi", "Cloud"],
+    "salary": "4-9 LPA",
+    "roadmap": "Electronics -> IoT Devices -> Cloud Integration",
+    "future_scope": "High Growth",
+    "projects": [
+      "Smart Agriculture System",
+      "Smart Energy Meter",
+      "IoT Health Monitoring",
+      "Smart Waste Management",
+      "Smart City Monitoring"
+    ]
+  },
+
+  {
+    "career": "Electrical Engineer",
+    "skills": ["Power Systems", "Electrical Machines", "PLC", "Automation"],
+    "salary": "3-8 LPA",
+    "roadmap": "Core Electrical -> PLC -> Automation",
+    "future_scope": "Stable Demand",
+    "projects": [
+      "Automatic Power Factor Correction",
+      "Smart Energy Monitoring",
+      "Industrial Automation System",
+      "Solar Power Management",
+      "PLC Based Conveyor Control"
+    ]
+  },
+
+  {
+    "career": "Mechanical Design Engineer",
+    "skills": ["AutoCAD", "SolidWorks", "CATIA"],
+    "salary": "3-8 LPA",
+    "roadmap": "CAD Tools -> Design Projects -> Manufacturing",
+    "future_scope": "Steady Demand",
+    "projects": [
+      "3D Engine Model",
+      "Robotic Arm Design",
+      "Automobile Chassis Design",
+      "Gearbox Design",
+      "CNC Machine Design"
+    ]
+  },
+
+  {
+    "career": "Civil Engineer",
+    "skills": ["AutoCAD", "STAAD Pro", "Surveying", "Construction"],
+    "salary": "3-7 LPA",
+    "roadmap": "Civil Concepts -> Design Tools -> Site Experience",
+    "future_scope": "Consistent Demand",
+    "projects": [
+      "Smart Building Design",
+      "Bridge Design Analysis",
+      "Traffic Management System",
+      "Earthquake Resistant Structure",
+      "Water Supply Network Design"
+    ]
+  },
+
+  {
+    "career": "Digital Marketing Specialist",
+    "skills": ["SEO", "Google Ads", "Social Media Marketing", "Analytics"],
+    "salary": "3-8 LPA",
+    "roadmap": "SEO -> Ads -> Analytics -> Campaigns",
+    "future_scope": "High Growth",
+    "projects": [
+      "SEO Optimization Project",
+      "Social Media Campaign Analysis",
+      "Google Ads Performance Dashboard",
+      "Website Traffic Analytics",
+      "Brand Growth Strategy Project"
+    ]
+  },
+
+  {
+    "career": "Government Jobs",
+    "skills": ["Aptitude", "Reasoning", "Current Affairs", "General Studies"],
+    "salary": "4-12 LPA",
+    "roadmap": "Preparation -> Mock Tests -> Exams -> Interview",
+    "future_scope": "Stable Career",
+    "projects": [
+      "Current Affairs Tracker",
+      "Quiz Application",
+      "Exam Preparation Portal",
+      "Mock Test Platform",
+      "Government Scheme Portal"
+    ]
+  }
+]

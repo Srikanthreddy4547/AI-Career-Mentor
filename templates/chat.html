@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Career Mentor</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+            display:flex;
+            height:100vh;
+        }
+
+        .sidebar{
+            width:250px;
+            background:#111827;
+            padding:20px;
+        }
+
+        .sidebar h2{
+            color:#60a5fa;
+            margin-bottom:30px;
+        }
+
+        .menu-item{
+            padding:15px;
+            margin-bottom:10px;
+            background:#1f2937;
+            border-radius:10px;
+            cursor:pointer;
+        }
+
+        .menu-item:hover{
+            background:#374151;
+        }
+
+        .main{
+            flex:1;
+            display:flex;
+            flex-direction:column;
+        }
+
+        .header{
+            padding:20px;
+            background:#111827;
+            border-bottom:1px solid #374151;
+        }
+
+        .chat-area{
+            flex:1;
+            padding:20px;
+            overflow-y:auto;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:20px;
+            border-radius:15px;
+            margin-top:15px;
+            border:1px solid #334155;
+        }
+
+        .section{
+            margin-top:10px;
+            padding:10px;
+            background:#334155;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        .content{
+            display:none;
+            padding:10px;
+            margin-top:5px;
+            background:#0f172a;
+            border-radius:8px;
+        }
+
+        .input-area{
+            padding:20px;
+            background:#111827;
+            display:flex;
+            gap:10px;
+        }
+
+        input{
+            flex:1;
+            padding:15px;
+            border:none;
+            border-radius:10px;
+            font-size:16px;
+        }
+
+        button{
+            padding:15px 20px;
+            border:none;
+            border-radius:10px;
+            background:#2563eb;
+            color:white;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#1d4ed8;
+        }
+
+        .welcome{
+            font-size:18px;
+            color:#93c5fd;
+            margin-bottom:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>🎓 Career Mentor</h2>
+
+    <a href="/dashboard" style="text-decoration:none;color:white;">
+        <div class="menu-item">🏠 Dashboard</div>
+    </a>
+
+    <a href="/chat" style="text-decoration:none;color:white;">
+        <div class="menu-item">💼 Careers</div>
+    </a>
+
+    <a href="/trends" style="text-decoration:none;color:white;">
+        <div class="menu-item">📈 Trends</div>
+    </a>
+
+    <a href="/resume" style="text-decoration:none;color:white;">
+        <div class="menu-item">📄 Resume Builder</div>
+    </a>
+
+    <a href="#" style="text-decoration:none;color:white;">
+        <div class="menu-item">🎤 Voice Assistant</div>
+    </a>
+
+    <a href="/login" style="text-decoration:none;color:white;">
+        <div class="menu-item">🚪 Logout</div>
+    </a>
+
+</div>
+<div class="main">
+
+    <div class="header">
+        <h1>AI Career Mentor</h1>
+    </div>
+
+    <div class="chat-area">
+
+        <div class="welcome">
+            Ask any career-related question in English or Telugu.
+        </div>
+
+        <div id="chat-container"></div>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="question"
+            placeholder="Ask your career question...">
+
+        <button onclick="startVoice()">🎤</button>
+
+        <button onclick="sendQuestion()">Send</button>
+
+    </div>
+
+</div>
+
+<script>
+
+function startVoice(){
+
+    const SpeechRecognition =
+    window.SpeechRecognition ||
+    window.webkitSpeechRecognition;
+
+    const recognition =
+    new SpeechRecognition();
+
+    recognition.lang = "te-IN";
+
+    recognition.onresult = function(event){
+
+        let speechText =
+        event.results[0][0].transcript;
+
+        document.getElementById("question").value =
+        speechText;
+    };
+
+    recognition.start();
+}
+
+async function sendQuestion(){
+
+    let question =
+    document.getElementById("question").value;
+
+    let response = await fetch("/ask",{
+
+        method:"POST",
+
+        headers:{
+            "Content-Type":"application/json"
+        },
+
+        body:JSON.stringify({
+            question:question
+        })
+
+    });
+
+    let data = await response.json();
+
+    let chatContainer =
+document.getElementById("chat-container");
+
+chatContainer.innerHTML += `
+<div class="card">
+<b>🧑 You:</b><br>
+${question}
+</div>
+`;
+
+chatContainer.innerHTML += data.answer;
+
+chatContainer.scrollTop =
+chatContainer.scrollHeight;
+}
+
+function toggle(id){
+
+    let x =
+    document.getElementById(id);
+
+    if(x.style.display==="block"){
+        x.style.display="none";
+    }
+    else{
+        x.style.display="block";
+    }
+}
+
+</script>
+
+</body>
+</html>
