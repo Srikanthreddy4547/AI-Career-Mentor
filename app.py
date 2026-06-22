@@ -1,4 +1,4 @@
-from flask import Flask, render_template, request, jsonify, send_file
+from flask import Flask, render_template, request, jsonify, send_file, redirect
 from reportlab.pdfgen import canvas
 import json
 
@@ -9,7 +9,7 @@ with open("data/careers.json", "r", encoding="utf-8") as file:
 
 @app.route('/')
 def home():
-    return "AI Career Mentor Project Started Successfully"
+    return redirect('/login')
 
 @app.route('/register')
 def register():
